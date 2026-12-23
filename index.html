@@ -8,8 +8,11 @@
   <style>
     body { min-height: 100vh; }
     body[data-mood=light]    { --bs-body-bg: #fff4dc; }
-    body[data-mood=learning] { --bs-body-bg: #10233f; }
-    body[data-mood=serious]  { --bs-body-bg: #17151a; }
+    body[data-mood=learning] { --bs-body-bg: #e6eefc; }
+    body[data-mood=serious]  { --bs-body-bg: #ece8f0; }
+    [data-bs-theme=dark] body[data-mood=light]    { --bs-body-bg: #2b2413; }
+    [data-bs-theme=dark] body[data-mood=learning] { --bs-body-bg: #10233f; }
+    [data-bs-theme=dark] body[data-mood=serious]  { --bs-body-bg: #1f1a26; }
     .tile { aspect-ratio: 2 / 3; object-fit: cover; }
   </style>
 </head>
@@ -51,6 +54,6 @@
     <p id="count" class="small text-body-secondary"></p>
     <div id="list" class="row row-cols-2 row-cols-md-4 row-cols-lg-6 g-2"></div>
   </main>
-  <script src="app.js?v=2"></script>
+  <script src="app.js?v=3"></script>
 </body>
 </html>

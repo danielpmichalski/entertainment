@@ -2,6 +2,11 @@ const $ = id => document.getElementById(id);
 let items = [];
 let picked = null;
 
+const darkMode = matchMedia('(prefers-color-scheme: dark)');
+const applyTheme = () => { document.documentElement.dataset.bsTheme = darkMode.matches ? 'dark' : 'light'; };
+darkMode.addEventListener('change', applyTheme);
+applyTheme();
+
 function el(tag, className, text) {
   const node = document.createElement(tag);
   node.className = className;
@@ -70,9 +75,7 @@ function visible() {
 }
 
 function render() {
-  const mood = $('mood').value;
-  document.body.dataset.mood = mood;
-  document.documentElement.dataset.bsTheme = ['learning', 'serious'].includes(mood) ? 'dark' : 'light';
+  document.body.dataset.mood = $('mood').value;
   const shown = picked ? [picked] : visible();
   $('count').textContent = picked ? 'Wylosowane. Zmień filtr, żeby zobaczyć całą listę.' : `Pozycji: ${shown.length}`;
   observer.disconnect();
