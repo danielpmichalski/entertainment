@@ -42,7 +42,8 @@
             "film",
             "series",
             "youtube",
-            "magazine"
+            "magazine",
+            "music"
           ]
         },
         "title": {
@@ -69,9 +70,8 @@
           "items": {
             "enum": [
               "light",
-              "serious",
               "learning",
-              "inspiring"
+              "serious"
             ]
           },
           "uniqueItems": true
