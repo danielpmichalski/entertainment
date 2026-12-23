@@ -19,19 +19,20 @@
 <body>
   <main class="container py-3">
     <h1 class="h4">Moja półka</h1>
+    <div class="d-flex flex-wrap gap-2 mb-2">
+      <input type="radio" class="btn-check" name="type" id="type-all" value="" checked>
+      <label class="btn btn-outline-primary" for="type-all">Wszystko</label>
+      <input type="radio" class="btn-check" name="type" id="type-book" value="book">
+      <label class="btn btn-outline-primary" for="type-book">Książki</label>
+      <input type="radio" class="btn-check" name="type" id="type-film" value="film">
+      <label class="btn btn-outline-primary" for="type-film">Filmy</label>
+      <input type="radio" class="btn-check" name="type" id="type-series" value="series">
+      <label class="btn btn-outline-primary" for="type-series">Seriale</label>
+      <input type="radio" class="btn-check" name="type" id="type-youtube" value="youtube">
+      <label class="btn btn-outline-primary" for="type-youtube">YouTube</label>
+    </div>
     <div class="row g-2 mb-2">
-      <div class="col-6 col-md-3">
-        <select id="type" class="form-select" aria-label="Typ">
-          <option value="">Wszystko</option>
-          <option value="book">Książki</option>
-          <option value="film">Filmy</option>
-          <option value="series">Seriale</option>
-          <option value="youtube">YouTube</option>
-          <option value="magazine">Czasopisma</option>
-          <option value="music">Muzyka</option>
-        </select>
-      </div>
-      <div class="col-6 col-md-3">
+      <div class="col-6 col-md-4">
         <select id="mood" class="form-select" aria-label="Nastrój">
           <option value="">Każdy nastrój</option>
           <option value="light">Lekkie</option>
@@ -39,21 +40,21 @@
           <option value="serious">Poważne</option>
         </select>
       </div>
-      <div class="col-6 col-md-3">
-        <input id="search" type="search" class="form-control" placeholder="Szukaj" aria-label="Szukaj">
-      </div>
-      <div class="col-6 col-md-3">
+      <div class="col-6 col-md-4">
         <select id="sort" class="form-select" aria-label="Sortowanie">
           <option value="title">Tytuł A–Z</option>
           <option value="creator">Autor A–Z</option>
           <option value="newest">Ostatnio dodane</option>
         </select>
       </div>
+      <div class="col-12 col-md-4">
+        <input id="search" type="search" class="form-control" placeholder="Szukaj" aria-label="Szukaj">
+      </div>
     </div>
     <button id="random" class="btn btn-primary w-100 mb-2">Losuj</button>
     <p id="count" class="small text-body-secondary"></p>
     <div id="list" class="row row-cols-2 row-cols-md-4 row-cols-lg-6 g-2"></div>
   </main>
-  <script src="app.js?v=3"></script>
+  <script src="app.js?v=4"></script>
 </body>
 </html>

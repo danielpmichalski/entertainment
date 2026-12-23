@@ -63,11 +63,12 @@ function tile(item) {
 }
 
 function visible() {
+  const type = document.querySelector('input[name=type]:checked').value;
   const query = $('search').value.trim().toLowerCase();
   const sort = $('sort').value;
   return items
     .filter(i => !['done', 'dropped'].includes(i.status))
-    .filter(i => !$('type').value || i.type === $('type').value)
+    .filter(i => !type || i.type === type)
     .filter(i => !$('mood').value || i.mood?.includes($('mood').value))
     .filter(i => `${i.title} ${i.creator ?? ''}`.toLowerCase().includes(query))
     .sort((a, b) => sort === 'newest' ? b.id - a.id
@@ -82,8 +83,8 @@ function render() {
   $('list').replaceChildren(...shown.map(tile));
 }
 
-for (const id of ['type', 'mood', 'search', 'sort']) {
-  $(id).addEventListener('input', () => { picked = null; render(); });
+for (const control of document.querySelectorAll('input, select')) {
+  control.addEventListener('input', () => { picked = null; render(); });
 }
 
 $('random').addEventListener('click', () => {
