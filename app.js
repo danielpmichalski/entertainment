@@ -9,20 +9,50 @@ function el(tag, className, text) {
   return node;
 }
 
+// Covers for books without coverUrl: looked up in Open Library when the tile scrolls into view.
+const covers = new Map();
+
+function addCover(card, url) {
+  const img = el('img', 'card-img-top tile');
+  Object.assign(img, { src: url, alt: '', loading: 'lazy' });
+  img.onerror = () => img.remove();
+  card.prepend(img);
+}
+
+function findCover(item) {
+  if (!covers.has(item.id)) {
+    const query = new URLSearchParams({ title: item.title.replace(/ \(.*\)/, ''), fields: 'cover_i', limit: 1 });
+    if (item.creator) query.set('author', item.creator.split(',')[0]);
+    covers.set(item.id, fetch(`https://openlibrary.org/search.json?${query}`)
+      .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(d => d.docs[0]?.cover_i && `https://covers.openlibrary.org/b/id/${d.docs[0].cover_i}-M.jpg`)
+      .catch(() => { covers.delete(item.id); }));
+  }
+  return covers.get(item.id);
+}
+
+const observer = new IntersectionObserver(entries => {
+  for (const { isIntersecting, target } of entries) {
+    if (!isIntersecting) continue;
+    observer.unobserve(target);
+    findCover(target.item).then(url => url && addCover(target, url));
+  }
+});
+
 function tile(item) {
   const col = el('div', 'col');
   const card = el(item.url ? 'a' : 'div', 'card h-100 text-decoration-none');
   if (item.url) Object.assign(card, { href: item.url, target: '_blank', rel: 'noopener' });
-  if (item.coverUrl) {
-    const img = el('img', 'card-img-top tile');
-    Object.assign(img, { src: item.coverUrl, alt: '', loading: 'lazy' });
-    card.append(img);
-  }
   const body = el('div', 'card-body p-2');
   body.append(el('div', 'fw-semibold', item.title));
   body.append(el('div', 'small text-body-secondary', [item.creator, item.year].filter(Boolean).join(', ')));
   if (item.note) body.append(el('div', 'small', item.note));
   card.append(body);
+  if (item.coverUrl) addCover(card, item.coverUrl);
+  else if (item.type === 'book') {
+    card.item = item;
+    observer.observe(card);
+  }
   col.append(card);
   return col;
 }
@@ -45,6 +75,7 @@ function render() {
   document.documentElement.dataset.bsTheme = ['learning', 'serious'].includes(mood) ? 'dark' : 'light';
   const shown = picked ? [picked] : visible();
   $('count').textContent = picked ? 'Wylosowane. Zmień filtr, żeby zobaczyć całą listę.' : `Pozycji: ${shown.length}`;
+  observer.disconnect();
   $('list').replaceChildren(...shown.map(tile));
 }
 
