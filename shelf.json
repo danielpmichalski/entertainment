@@ -1,0 +1,1759 @@
+{
+  "$schema": "./shelf.schema.json",
+  "version": 1,
+  "items": [
+    {
+      "id": 1,
+      "type": "film",
+      "title": "Home",
+      "status": "todo"
+    },
+    {
+      "id": 2,
+      "type": "film",
+      "title": "Spotlight",
+      "status": "todo"
+    },
+    {
+      "id": 3,
+      "type": "film",
+      "title": "Network",
+      "status": "todo"
+    },
+    {
+      "id": 4,
+      "type": "film",
+      "title": "Captain Fantastic",
+      "status": "todo"
+    },
+    {
+      "id": 5,
+      "type": "film",
+      "title": "Footloose",
+      "status": "todo"
+    },
+    {
+      "id": 6,
+      "type": "film",
+      "title": "Summer Holiday",
+      "status": "todo"
+    },
+    {
+      "id": 7,
+      "type": "film",
+      "title": "Godziny",
+      "status": "todo",
+      "year": 2002,
+      "url": "https://www.filmweb.pl/film/Godziny-2002-32380"
+    },
+    {
+      "id": 8,
+      "type": "film",
+      "title": "Film biograficzny o Mötley Crüe",
+      "status": "todo"
+    },
+    {
+      "id": 9,
+      "type": "film",
+      "title": "Film biograficzny o Eltonie Johnie",
+      "status": "todo"
+    },
+    {
+      "id": 10,
+      "type": "film",
+      "title": "Mad Max (najnowszy)",
+      "status": "todo"
+    },
+    {
+      "id": 11,
+      "type": "film",
+      "title": "Once Upon a Time in the West",
+      "status": "todo",
+      "url": "https://youtu.be/YW-7id5W0RU"
+    },
+    {
+      "id": 12,
+      "type": "film",
+      "title": "Nazywają mnie Trinity",
+      "status": "todo",
+      "url": "https://youtu.be/r8dfQja43Ik"
+    },
+    {
+      "id": 13,
+      "type": "film",
+      "title": "Sens życia oraz jego brak",
+      "status": "todo"
+    },
+    {
+      "id": 14,
+      "type": "film",
+      "title": "12 gniewnych ludzi",
+      "status": "todo"
+    },
+    {
+      "id": 15,
+      "type": "film",
+      "title": "Heavy Metal",
+      "status": "todo",
+      "year": 1981
+    },
+    {
+      "id": 16,
+      "type": "film",
+      "title": "Księga rekordów Szutki",
+      "status": "todo"
+    },
+    {
+      "id": 17,
+      "type": "film",
+      "title": "Liar Liar",
+      "status": "todo"
+    },
+    {
+      "id": 18,
+      "type": "film",
+      "title": "Don Jon",
+      "status": "todo",
+      "year": 2013,
+      "url": "https://www.filmweb.pl/film/Don+Jon-2013-648179"
+    },
+    {
+      "id": 19,
+      "type": "film",
+      "title": "Ojciec i syn",
+      "status": "todo",
+      "creator": "Aleksandr Sokurow"
+    },
+    {
+      "id": 20,
+      "type": "film",
+      "title": "The Most Reluctant Convert: The Untold Story of C.S. Lewis",
+      "status": "todo"
+    },
+    {
+      "id": 21,
+      "type": "film",
+      "title": "Hugo i jego wynalazek",
+      "status": "todo"
+    },
+    {
+      "id": 22,
+      "type": "film",
+      "title": "The Tomorrow War",
+      "status": "todo"
+    },
+    {
+      "id": 23,
+      "type": "film",
+      "title": "Sound of Freedom",
+      "status": "todo"
+    },
+    {
+      "id": 24,
+      "type": "film",
+      "title": "Dom zły",
+      "status": "todo"
+    },
+    {
+      "id": 25,
+      "type": "film",
+      "title": "Anatomia zła",
+      "status": "todo"
+    },
+    {
+      "id": 26,
+      "type": "film",
+      "title": "The Promised Land",
+      "status": "todo",
+      "year": 2023
+    },
+    {
+      "id": 27,
+      "type": "film",
+      "title": "The Creator",
+      "status": "todo"
+    },
+    {
+      "id": 28,
+      "type": "film",
+      "title": "Flatliners",
+      "status": "todo",
+      "year": 1990
+    },
+    {
+      "id": 29,
+      "type": "film",
+      "title": "Rodzice od zaraz",
+      "status": "todo"
+    },
+    {
+      "id": 30,
+      "type": "film",
+      "title": "GameBoy movie",
+      "status": "todo"
+    },
+    {
+      "id": 31,
+      "type": "film",
+      "title": "Billionaire Boys Club",
+      "status": "todo"
+    },
+    {
+      "id": 32,
+      "type": "film",
+      "title": "Legend",
+      "status": "todo"
+    },
+    {
+      "id": 33,
+      "type": "film",
+      "title": "Nie jesteś sama",
+      "status": "todo"
+    },
+    {
+      "id": 34,
+      "type": "film",
+      "title": "Anatomia upadku",
+      "status": "todo"
+    },
+    {
+      "id": 35,
+      "type": "film",
+      "title": "Wszystkie odcienie światła",
+      "status": "todo"
+    },
+    {
+      "id": 36,
+      "type": "film",
+      "title": "Apetyt na więcej",
+      "status": "todo"
+    },
+    {
+      "id": 37,
+      "type": "film",
+      "title": "XIII poprawka",
+      "status": "todo"
+    },
+    {
+      "id": 38,
+      "type": "film",
+      "title": "The Boy, the Mole, the Fox and the Horse",
+      "status": "todo"
+    },
+    {
+      "id": 39,
+      "type": "film",
+      "title": "Wiek Adeline",
+      "status": "todo"
+    },
+    {
+      "id": 40,
+      "type": "film",
+      "title": "Megalopolis",
+      "status": "todo"
+    },
+    {
+      "id": 41,
+      "type": "film",
+      "title": "Blade Runner 2049: prequel short films",
+      "status": "todo",
+      "url": "https://youtube.com/watch?v=Ffxo_6Cg0Cw"
+    },
+    {
+      "id": 42,
+      "type": "film",
+      "title": "Zbrodnie pamięci",
+      "status": "todo",
+      "year": 2023,
+      "url": "https://www.imdb.com/video/vi2444609049/"
+    },
+    {
+      "id": 43,
+      "type": "film",
+      "title": "80 milionów",
+      "status": "todo"
+    },
+    {
+      "id": 44,
+      "type": "film",
+      "title": "Shiver",
+      "status": "todo"
+    },
+    {
+      "id": 45,
+      "type": "film",
+      "title": "Mars Express",
+      "status": "todo",
+      "year": 2023,
+      "url": "https://www.imdb.com/title/tt26915336"
+    },
+    {
+      "id": 46,
+      "type": "film",
+      "title": "Lost in Starlight",
+      "status": "todo",
+      "year": 2025,
+      "url": "https://www.imdb.com/title/tt28664733/"
+    },
+    {
+      "id": 47,
+      "type": "film",
+      "title": "Salda: A Bridge to the Red Planet",
+      "status": "todo",
+      "year": 2025,
+      "url": "https://www.imdb.com/title/tt38590417/"
+    },
+    {
+      "id": 48,
+      "type": "film",
+      "title": "Mumia 4",
+      "status": "todo"
+    },
+    {
+      "id": 49,
+      "type": "film",
+      "title": "OtherLife",
+      "status": "todo"
+    },
+    {
+      "id": 50,
+      "type": "film",
+      "title": "First Man",
+      "status": "todo",
+      "url": "https://www.universalpicturesathome.com/movies/first-man"
+    },
+    {
+      "id": 51,
+      "type": "film",
+      "title": "Marinka",
+      "status": "todo"
+    },
+    {
+      "id": 52,
+      "type": "film",
+      "title": "Dziki, dziki wschód",
+      "status": "todo"
+    },
+    {
+      "id": 53,
+      "type": "series",
+      "title": "Fawlty Towers",
+      "status": "todo"
+    },
+    {
+      "id": 54,
+      "type": "series",
+      "title": "A Series of Unfortunate Events",
+      "status": "todo"
+    },
+    {
+      "id": 55,
+      "type": "series",
+      "title": "Gasaraki",
+      "status": "todo"
+    },
+    {
+      "id": 56,
+      "type": "series",
+      "title": "Future GPX Cyber Formula",
+      "status": "todo"
+    },
+    {
+      "id": 57,
+      "type": "series",
+      "title": "Gunbuster",
+      "status": "todo"
+    },
+    {
+      "id": 58,
+      "type": "series",
+      "title": "Sonic Soldier Borgman",
+      "status": "todo"
+    },
+    {
+      "id": 59,
+      "type": "series",
+      "title": "Sol Bianca",
+      "status": "todo",
+      "year": 1990
+    },
+    {
+      "id": 60,
+      "type": "series",
+      "title": "True Detective",
+      "status": "todo"
+    },
+    {
+      "id": 61,
+      "type": "series",
+      "title": "Fleabag",
+      "status": "todo"
+    },
+    {
+      "id": 62,
+      "type": "series",
+      "title": "The White Lotus",
+      "status": "todo"
+    },
+    {
+      "id": 63,
+      "type": "youtube",
+      "title": "Kanał o historii",
+      "status": "todo",
+      "url": "https://m.youtube.com/playlist?list=PLNx3ctq37crHGh8XnCib7x8UAuRpcZ4I7"
+    },
+    {
+      "id": 64,
+      "type": "youtube",
+      "title": "Sieb Fothers",
+      "status": "todo",
+      "url": "https://m.youtube.com/@siebfothers"
+    },
+    {
+      "id": 65,
+      "type": "book",
+      "title": "Książki o inflacji (wybrać)",
+      "status": "todo",
+      "url": "https://inflationdata.com/articles/2021/08/19/9-inflation-books-you-must-read/"
+    },
+    {
+      "id": 66,
+      "type": "book",
+      "title": "365 lekcji religii",
+      "status": "todo",
+      "url": "https://365lekcjireligii.pl/"
+    },
+    {
+      "id": 67,
+      "type": "book",
+      "title": "Sztuka uważnego rodzicielstwa",
+      "status": "todo"
+    },
+    {
+      "id": 68,
+      "type": "book",
+      "title": "Pod presją",
+      "status": "todo"
+    },
+    {
+      "id": 69,
+      "type": "book",
+      "title": "Jak wychowywać chłopca",
+      "status": "todo"
+    },
+    {
+      "id": 70,
+      "type": "book",
+      "title": "Powrót do swojego wewnętrznego domu",
+      "status": "todo",
+      "creator": "John Bradshaw"
+    },
+    {
+      "id": 71,
+      "type": "book",
+      "title": "The Hard Thing About Hard Things",
+      "status": "todo",
+      "creator": "Ben Horowitz"
+    },
+    {
+      "id": 72,
+      "type": "book",
+      "title": "Paideia. Formowanie człowieka greckiego",
+      "status": "todo"
+    },
+    {
+      "id": 73,
+      "type": "book",
+      "title": "Inteligentny inwestor XXI wieku",
+      "status": "todo",
+      "creator": "Independent Trader"
+    },
+    {
+      "id": 74,
+      "type": "book",
+      "title": "Little Red Book",
+      "status": "todo"
+    },
+    {
+      "id": 75,
+      "type": "book",
+      "title": "Silent Spring",
+      "status": "todo"
+    },
+    {
+      "id": 76,
+      "type": "book",
+      "title": "Cykl o Ijonie Tichym",
+      "status": "todo",
+      "creator": "Stanisław Lem"
+    },
+    {
+      "id": 77,
+      "type": "book",
+      "title": "Nowy umysł cesarza",
+      "status": "todo",
+      "creator": "Roger Penrose"
+    },
+    {
+      "id": 78,
+      "type": "book",
+      "title": "Dzieci Hitlera",
+      "status": "todo",
+      "creator": "Guido Knopp"
+    },
+    {
+      "id": 79,
+      "type": "book",
+      "title": "Anne Frank",
+      "status": "todo"
+    },
+    {
+      "id": 80,
+      "type": "book",
+      "title": "Inflacja. Wróg publiczny nr 1",
+      "status": "todo"
+    },
+    {
+      "id": 81,
+      "type": "book",
+      "title": "Uwięzieni w słowach rodziców",
+      "status": "todo",
+      "creator": "Agnieszka Kozak, Jacek Wasilewski"
+    },
+    {
+      "id": 82,
+      "type": "book",
+      "title": "Conquer Your Critical Inner Voice",
+      "status": "todo"
+    },
+    {
+      "id": 83,
+      "type": "book",
+      "title": "Czułość. Poradnik pozytywnego egoizmu",
+      "status": "todo"
+    },
+    {
+      "id": 84,
+      "type": "book",
+      "title": "Książki Nikoli Tesli (wybrać)",
+      "status": "todo"
+    },
+    {
+      "id": 85,
+      "type": "book",
+      "title": "Rulers of Evil",
+      "status": "todo"
+    },
+    {
+      "id": 86,
+      "type": "book",
+      "title": "Humanomics",
+      "status": "todo"
+    },
+    {
+      "id": 87,
+      "type": "book",
+      "title": "Nietota",
+      "status": "todo",
+      "creator": "Tadeusz Miciński"
+    },
+    {
+      "id": 88,
+      "type": "book",
+      "title": "622 upadki Bunga, czyli Demoniczna kobieta",
+      "status": "todo",
+      "creator": "Witkacy"
+    },
+    {
+      "id": 89,
+      "type": "book",
+      "title": "Neopogaństwo",
+      "status": "todo",
+      "creator": "Maciej Strutyński"
+    },
+    {
+      "id": 90,
+      "type": "book",
+      "title": "Academia Militans",
+      "status": "todo"
+    },
+    {
+      "id": 91,
+      "type": "book",
+      "title": "Dante and His Divine Comedy",
+      "status": "todo",
+      "creator": "Timothy B. Shutt"
+    },
+    {
+      "id": 92,
+      "type": "book",
+      "title": "Modlitwa przebaczenia",
+      "status": "todo",
+      "creator": "Robert DeGrandis"
+    },
+    {
+      "id": 93,
+      "type": "book",
+      "title": "Książki o teorii poliwagalnej (wybrać)",
+      "status": "todo"
+    },
+    {
+      "id": 94,
+      "type": "book",
+      "title": "Od matematyki do programowania uogólnionego",
+      "status": "todo"
+    },
+    {
+      "id": 95,
+      "type": "book",
+      "title": "Książka Toma Clancy'ego (wybrać)",
+      "status": "todo",
+      "creator": "Tom Clancy"
+    },
+    {
+      "id": 96,
+      "type": "book",
+      "title": "Vedic Physics: Scientific Origin of Hinduism",
+      "status": "todo"
+    },
+    {
+      "id": 97,
+      "type": "book",
+      "title": "Droga do zniewolenia",
+      "status": "todo"
+    },
+    {
+      "id": 98,
+      "type": "book",
+      "title": "Tymczasowa strefa autonomiczna",
+      "status": "todo"
+    },
+    {
+      "id": 99,
+      "type": "book",
+      "title": "Konstytucja wolności",
+      "status": "todo"
+    },
+    {
+      "id": 100,
+      "type": "book",
+      "title": "O wolności ludzkiej woli",
+      "status": "todo"
+    },
+    {
+      "id": 101,
+      "type": "book",
+      "title": "Książka o Riddicku (wybrać)",
+      "status": "todo"
+    },
+    {
+      "id": 102,
+      "type": "book",
+      "title": "Faszyzm, który nadchodzi",
+      "status": "todo"
+    },
+    {
+      "id": 103,
+      "type": "book",
+      "title": "Jak działa faszyzm",
+      "status": "todo"
+    },
+    {
+      "id": 104,
+      "type": "book",
+      "title": "The Orthodox Way",
+      "status": "todo"
+    },
+    {
+      "id": 105,
+      "type": "book",
+      "title": "Strach ucieleśniony",
+      "status": "todo",
+      "creator": "Bessel van der Kolk"
+    },
+    {
+      "id": 106,
+      "type": "book",
+      "title": "Prophetic Integrity",
+      "status": "todo",
+      "creator": "Kendall"
+    },
+    {
+      "id": 107,
+      "type": "book",
+      "title": "Z kim ja muszę pracować?!",
+      "status": "todo",
+      "creator": "Per Henrik Stenstrøm"
+    },
+    {
+      "id": 108,
+      "type": "book",
+      "title": "The Moral Order",
+      "status": "todo",
+      "creator": "Raoul Naroll"
+    },
+    {
+      "id": 109,
+      "type": "book",
+      "title": "Unprotected Texts",
+      "status": "todo"
+    },
+    {
+      "id": 110,
+      "type": "book",
+      "title": "Grace and Grit",
+      "status": "todo"
+    },
+    {
+      "id": 111,
+      "type": "book",
+      "title": "The Spectrum of Consciousness",
+      "status": "todo",
+      "creator": "Ken Wilber"
+    },
+    {
+      "id": 112,
+      "type": "book",
+      "title": "Wiara jest wyborem",
+      "status": "todo",
+      "creator": "Pierre Talec"
+    },
+    {
+      "id": 113,
+      "type": "book",
+      "title": "W domowym Kościele",
+      "status": "todo"
+    },
+    {
+      "id": 114,
+      "type": "book",
+      "title": "The Devils (Biesy)",
+      "status": "todo",
+      "creator": "Fyodor Dostoevsky"
+    },
+    {
+      "id": 115,
+      "type": "book",
+      "title": "What Is Life?",
+      "status": "todo",
+      "creator": "Erwin Schrödinger"
+    },
+    {
+      "id": 116,
+      "type": "book",
+      "title": "When Languages Die",
+      "status": "todo"
+    },
+    {
+      "id": 117,
+      "type": "book",
+      "title": "A History of Formal Logic",
+      "status": "todo",
+      "creator": "J.M. Bocheński"
+    },
+    {
+      "id": 118,
+      "type": "book",
+      "title": "The Logic of Religion",
+      "status": "todo",
+      "creator": "J.M. Bocheński",
+      "year": 1965
+    },
+    {
+      "id": 119,
+      "type": "book",
+      "title": "Asertywność. Sięgaj po to, czego chcesz, nie raniąc innych",
+      "status": "todo"
+    },
+    {
+      "id": 120,
+      "type": "book",
+      "title": "Abstraction and Empathy",
+      "status": "todo"
+    },
+    {
+      "id": 121,
+      "type": "book",
+      "title": "The Architecture of Happiness",
+      "status": "todo",
+      "creator": "Alain de Botton"
+    },
+    {
+      "id": 122,
+      "type": "book",
+      "title": "Wyzwolony mężczyzna",
+      "status": "todo",
+      "creator": "Warren Farrell"
+    },
+    {
+      "id": 123,
+      "type": "book",
+      "title": "We Who Wrestle with God",
+      "status": "todo",
+      "creator": "Jordan Peterson"
+    },
+    {
+      "id": 124,
+      "type": "book",
+      "title": "Następny",
+      "status": "todo",
+      "creator": "Katarzyna Woźniak"
+    },
+    {
+      "id": 125,
+      "type": "book",
+      "title": "Proof of a Conspiracy",
+      "status": "todo",
+      "creator": "John Robison"
+    },
+    {
+      "id": 126,
+      "type": "book",
+      "title": "Devil Worship in France",
+      "status": "todo"
+    },
+    {
+      "id": 127,
+      "type": "book",
+      "title": "Giuseppe Mazzini and the Origins of Fascism",
+      "status": "todo"
+    },
+    {
+      "id": 128,
+      "type": "book",
+      "title": "What Is ChatGPT Doing... and Why Does It Work?",
+      "status": "todo",
+      "creator": "Stephen Wolfram"
+    },
+    {
+      "id": 129,
+      "type": "book",
+      "title": "Tinker Dabble Doodle Try",
+      "status": "todo"
+    },
+    {
+      "id": 130,
+      "type": "book",
+      "title": "The Singularity Is Nearer",
+      "status": "todo"
+    },
+    {
+      "id": 131,
+      "type": "book",
+      "title": "Chrześcijaństwo. Amoralna religia",
+      "status": "todo"
+    },
+    {
+      "id": 132,
+      "type": "book",
+      "title": "Chronicles from the Future",
+      "status": "todo",
+      "creator": "Paul Dienach"
+    },
+    {
+      "id": 133,
+      "type": "book",
+      "title": "Książki o byciu aktywnym ojcem (wybrać)",
+      "status": "todo",
+      "creator": "Wojciech Mikołuszko"
+    },
+    {
+      "id": 134,
+      "type": "book",
+      "title": "Love, Pamela",
+      "status": "todo",
+      "creator": "Pamela Anderson"
+    },
+    {
+      "id": 135,
+      "type": "book",
+      "title": "Dzieje kapitalizmu",
+      "status": "todo"
+    },
+    {
+      "id": 136,
+      "type": "book",
+      "title": "The Decadent Society",
+      "status": "todo"
+    },
+    {
+      "id": 137,
+      "type": "book",
+      "title": "Kremlowska szkoła negocjacji",
+      "status": "todo"
+    },
+    {
+      "id": 138,
+      "type": "book",
+      "title": "Kamienie na szaniec",
+      "status": "todo"
+    },
+    {
+      "id": 139,
+      "type": "book",
+      "title": "Umysł bez granic",
+      "status": "todo"
+    },
+    {
+      "id": 140,
+      "type": "book",
+      "title": "Zawisza Czarny",
+      "status": "todo"
+    },
+    {
+      "id": 141,
+      "type": "book",
+      "title": "Pieśń o Rolandzie",
+      "status": "todo"
+    },
+    {
+      "id": 142,
+      "type": "book",
+      "title": "Przezwyciężanie wstydu i współzależności",
+      "status": "todo"
+    },
+    {
+      "id": 143,
+      "type": "book",
+      "title": "Sto zabobonów",
+      "status": "todo",
+      "creator": "J.M. Bocheński"
+    },
+    {
+      "id": 144,
+      "type": "book",
+      "title": "O autorytecie i zabobonach",
+      "status": "todo",
+      "creator": "J.M. Bocheński"
+    },
+    {
+      "id": 145,
+      "type": "book",
+      "title": "Teoria cywilizacji",
+      "status": "todo",
+      "creator": "Feliks Koneczny"
+    },
+    {
+      "id": 146,
+      "type": "book",
+      "title": "Dawny ustrój i rewolucja",
+      "status": "todo",
+      "creator": "Alexis de Tocqueville",
+      "url": "https://wolnelektury.pl/katalog/lektura/tocqueville-dawny-ustroj-i-rewolucja.html"
+    },
+    {
+      "id": 147,
+      "type": "book",
+      "title": "Komedia ludzka",
+      "status": "todo",
+      "creator": "Honoré de Balzac"
+    },
+    {
+      "id": 148,
+      "type": "book",
+      "title": "Gospodarka i społeczeństwo",
+      "status": "todo",
+      "creator": "Max Weber"
+    },
+    {
+      "id": 149,
+      "type": "book",
+      "title": "Koniec pieniądza papierowego",
+      "status": "todo",
+      "creator": "Roland Baader"
+    },
+    {
+      "id": 150,
+      "type": "book",
+      "title": "Tolerancja represywna",
+      "status": "todo",
+      "creator": "Herbert Marcuse"
+    },
+    {
+      "id": 151,
+      "type": "book",
+      "title": "O wielości cywilizacyj",
+      "status": "todo",
+      "creator": "Feliks Koneczny"
+    },
+    {
+      "id": 152,
+      "type": "book",
+      "title": "Sens życia",
+      "status": "todo",
+      "creator": "Alfred Adler"
+    },
+    {
+      "id": 153,
+      "type": "book",
+      "title": "Encyklopedia antykultury",
+      "status": "todo"
+    },
+    {
+      "id": 154,
+      "type": "book",
+      "title": "Seeking Allah, Finding Jesus",
+      "status": "todo",
+      "creator": "Nabeel Qureshi"
+    },
+    {
+      "id": 155,
+      "type": "book",
+      "title": "Supozycje",
+      "status": "todo",
+      "creator": "Henryk Olesiak"
+    },
+    {
+      "id": 156,
+      "type": "book",
+      "title": "No God but One: Allah or Jesus?",
+      "status": "todo",
+      "creator": "Nabeel Qureshi"
+    },
+    {
+      "id": 157,
+      "type": "book",
+      "title": "Relief (western)",
+      "status": "todo"
+    },
+    {
+      "id": 158,
+      "type": "book",
+      "title": "Przydaj się",
+      "status": "todo",
+      "creator": "Arnold Schwarzenegger"
+    },
+    {
+      "id": 159,
+      "type": "book",
+      "title": "THX 1138",
+      "status": "todo",
+      "creator": "Ben Bova"
+    },
+    {
+      "id": 160,
+      "type": "book",
+      "title": "Zniewolone dzieciństwo",
+      "status": "todo",
+      "creator": "Alice Miller"
+    },
+    {
+      "id": 161,
+      "type": "book",
+      "title": "Historia filozofii",
+      "status": "todo",
+      "creator": "Giovanni Reale"
+    },
+    {
+      "id": 162,
+      "type": "book",
+      "title": "Wysoko wrażliwi",
+      "status": "todo",
+      "creator": "Elaine N. Aron"
+    },
+    {
+      "id": 163,
+      "type": "book",
+      "title": "Wysoko wrażliwi i miłość",
+      "status": "todo",
+      "creator": "Elaine N. Aron"
+    },
+    {
+      "id": 164,
+      "type": "book",
+      "title": "Lord of the Flies",
+      "status": "todo"
+    },
+    {
+      "id": 165,
+      "type": "book",
+      "title": "Fahrenheit 451",
+      "status": "todo"
+    },
+    {
+      "id": 166,
+      "type": "book",
+      "title": "Animal Farm",
+      "status": "todo"
+    },
+    {
+      "id": 167,
+      "type": "book",
+      "title": "Logan's Run",
+      "status": "todo"
+    },
+    {
+      "id": 168,
+      "type": "book",
+      "title": "A Clockwork Orange",
+      "status": "todo"
+    },
+    {
+      "id": 169,
+      "type": "book",
+      "title": "Brazil (dystopia)",
+      "status": "todo"
+    },
+    {
+      "id": 170,
+      "type": "book",
+      "title": "Soylent Green",
+      "status": "todo"
+    },
+    {
+      "id": 171,
+      "type": "book",
+      "title": "The Handmaid's Tale",
+      "status": "todo"
+    },
+    {
+      "id": 172,
+      "type": "book",
+      "title": "Atomowe nawyki",
+      "status": "todo"
+    },
+    {
+      "id": 173,
+      "type": "book",
+      "title": "48 praw władzy",
+      "status": "todo",
+      "creator": "Robert Greene"
+    },
+    {
+      "id": 174,
+      "type": "book",
+      "title": "Strach ma wielkie oczy",
+      "status": "todo"
+    },
+    {
+      "id": 175,
+      "type": "book",
+      "title": "Miej wyjebane, a będzie ci dane",
+      "status": "todo"
+    },
+    {
+      "id": 176,
+      "type": "book",
+      "title": "Emocje zadbane, masz wyjebane",
+      "status": "todo"
+    },
+    {
+      "id": 177,
+      "type": "book",
+      "title": "Reflexive Universe",
+      "status": "todo",
+      "creator": "Arthur M. Young"
+    },
+    {
+      "id": 178,
+      "type": "book",
+      "title": "Narodziny i upadek mocarstw",
+      "status": "todo"
+    },
+    {
+      "id": 179,
+      "type": "book",
+      "title": "The Growth Fetish",
+      "status": "todo"
+    },
+    {
+      "id": 180,
+      "type": "book",
+      "title": "The Great Turning",
+      "status": "todo"
+    },
+    {
+      "id": 181,
+      "type": "book",
+      "title": "Going Local",
+      "status": "todo"
+    },
+    {
+      "id": 182,
+      "type": "book",
+      "title": "Slow Is Beautiful",
+      "status": "todo"
+    },
+    {
+      "id": 183,
+      "type": "book",
+      "title": "Ideaflow",
+      "status": "todo"
+    },
+    {
+      "id": 184,
+      "type": "book",
+      "title": "Dowód",
+      "status": "todo"
+    },
+    {
+      "id": 185,
+      "type": "book",
+      "title": "Urodziłam się pomiędzy...",
+      "status": "todo",
+      "creator": "Zofia Reklewska-Braun"
+    },
+    {
+      "id": 186,
+      "type": "book",
+      "title": "Księga dżihadu",
+      "status": "todo",
+      "creator": "Wojciech Szewko"
+    },
+    {
+      "id": 187,
+      "type": "book",
+      "title": "Mężczyzna na zakręcie",
+      "status": "todo",
+      "creator": "Masłowski"
+    },
+    {
+      "id": 188,
+      "type": "book",
+      "title": "No, bez jaj. W poszukiwaniu męskości",
+      "status": "todo",
+      "creator": "Masłowski"
+    },
+    {
+      "id": 189,
+      "type": "book",
+      "title": "Learned Optimism",
+      "status": "todo",
+      "creator": "Martin Seligman"
+    },
+    {
+      "id": 190,
+      "type": "book",
+      "title": "Flow",
+      "status": "todo",
+      "creator": "Mihaly Csikszentmihalyi"
+    },
+    {
+      "id": 191,
+      "type": "book",
+      "title": "Zdrowie i optymizm",
+      "status": "todo",
+      "creator": "Christopher Peterson"
+    },
+    {
+      "id": 192,
+      "type": "book",
+      "title": "Motywacja i osobowość",
+      "status": "todo",
+      "creator": "Abraham Maslow"
+    },
+    {
+      "id": 193,
+      "type": "book",
+      "title": "On Becoming a Person",
+      "status": "todo",
+      "creator": "Carl Rogers"
+    },
+    {
+      "id": 194,
+      "type": "book",
+      "title": "Teoria ludzkich motywacji",
+      "status": "todo",
+      "creator": "Abraham Maslow"
+    },
+    {
+      "id": 195,
+      "type": "book",
+      "title": "Power and Progress",
+      "status": "todo",
+      "creator": "Daron Acemoglu, Simon Johnson"
+    },
+    {
+      "id": 196,
+      "type": "book",
+      "title": "The Fifth Discipline",
+      "status": "todo",
+      "creator": "Peter Senge"
+    },
+    {
+      "id": 197,
+      "type": "book",
+      "title": "How Big Things Get Done",
+      "status": "todo",
+      "creator": "Bent Flyvbjerg"
+    },
+    {
+      "id": 198,
+      "type": "book",
+      "title": "Crucial Conversations",
+      "status": "todo"
+    },
+    {
+      "id": 199,
+      "type": "book",
+      "title": "Bezwzględni",
+      "status": "todo",
+      "creator": "Sarah Wynn-Williams"
+    },
+    {
+      "id": 200,
+      "type": "book",
+      "title": "Piękno męża",
+      "status": "todo",
+      "creator": "Anne Carson"
+    },
+    {
+      "id": 201,
+      "type": "book",
+      "title": "Forbidden Childhood",
+      "status": "todo",
+      "creator": "Ruth Slenczynska"
+    },
+    {
+      "id": 202,
+      "type": "book",
+      "title": "Influencing the Masses",
+      "status": "todo",
+      "creator": "Klaus Brenner"
+    },
+    {
+      "id": 203,
+      "type": "book",
+      "title": "Doublespeak",
+      "status": "todo",
+      "creator": "William Lutz"
+    },
+    {
+      "id": 204,
+      "type": "book",
+      "title": "Baza ludzi umarłych",
+      "status": "todo"
+    },
+    {
+      "id": 205,
+      "type": "book",
+      "title": "Sztuka życia razem",
+      "status": "todo",
+      "creator": "Zygmunt Bauman"
+    },
+    {
+      "id": 206,
+      "type": "book",
+      "title": "Jak zdobyć przyjaciół i zjednać sobie ludzi",
+      "status": "todo",
+      "creator": "Dale Carnegie"
+    },
+    {
+      "id": 207,
+      "type": "book",
+      "title": "Więzi społeczne w erze internetu",
+      "status": "todo",
+      "creator": "Manuel Castells"
+    },
+    {
+      "id": 208,
+      "type": "book",
+      "title": "5 języków miłości",
+      "status": "todo",
+      "creator": "Gary Chapman"
+    },
+    {
+      "id": 209,
+      "type": "book",
+      "title": "Relacje na huśtawce",
+      "status": "todo",
+      "creator": "Agnieszka Kozak"
+    },
+    {
+      "id": 210,
+      "type": "book",
+      "title": "Człowiek istota społeczna",
+      "status": "todo",
+      "creator": "Elliot Aronson"
+    },
+    {
+      "id": 211,
+      "type": "book",
+      "title": "Anatomia miłości",
+      "status": "todo",
+      "creator": "Helen Fisher"
+    },
+    {
+      "id": 212,
+      "type": "book",
+      "title": "Mądrość psychopatów",
+      "status": "todo",
+      "creator": "Kevin Dutton"
+    },
+    {
+      "id": 213,
+      "type": "book",
+      "title": "Czuła przewodniczka",
+      "status": "todo",
+      "creator": "Natalia de Barbaro"
+    },
+    {
+      "id": 214,
+      "type": "book",
+      "title": "Stanowczo, łagodnie, bez lęku",
+      "status": "todo",
+      "creator": "Król-Fijewska"
+    },
+    {
+      "id": 215,
+      "type": "book",
+      "title": "Idealny tata",
+      "status": "todo"
+    },
+    {
+      "id": 216,
+      "type": "book",
+      "title": "Przyjaciele",
+      "status": "todo",
+      "creator": "Robin Dunbar"
+    },
+    {
+      "id": 217,
+      "type": "book",
+      "title": "Obsesja piękna",
+      "status": "todo"
+    },
+    {
+      "id": 218,
+      "type": "book",
+      "title": "Pasażer",
+      "status": "todo"
+    },
+    {
+      "id": 219,
+      "type": "book",
+      "title": "Stella Maris",
+      "status": "todo"
+    },
+    {
+      "id": 220,
+      "type": "book",
+      "title": "Co moje, nie ruszaj",
+      "status": "todo",
+      "creator": "Kamil Cebulski"
+    },
+    {
+      "id": 221,
+      "type": "book",
+      "title": "The Great Mother",
+      "status": "todo",
+      "creator": "Erich Neumann",
+      "year": 1955
+    },
+    {
+      "id": 222,
+      "type": "book",
+      "title": "The Warriors and the Worriers",
+      "status": "todo",
+      "creator": "Joyce Benenson"
+    },
+    {
+      "id": 223,
+      "type": "book",
+      "title": "Goddesses in Everywoman",
+      "status": "todo"
+    },
+    {
+      "id": 224,
+      "type": "book",
+      "title": "Zabawa, nauka, rozwój. Dla ojców przedszkolaków",
+      "status": "todo"
+    },
+    {
+      "id": 225,
+      "type": "book",
+      "title": "Intuicja. Wewnętrzny głos",
+      "status": "todo",
+      "creator": "Ethan Kross"
+    },
+    {
+      "id": 226,
+      "type": "book",
+      "title": "Wisłocka, czyli jak to ze sztuką kochania było",
+      "status": "todo",
+      "creator": "Konrad Szołajski"
+    },
+    {
+      "id": 227,
+      "type": "book",
+      "title": "The Mythical Man-Month",
+      "status": "todo"
+    },
+    {
+      "id": 228,
+      "type": "book",
+      "title": "Peopleware",
+      "status": "todo"
+    },
+    {
+      "id": 229,
+      "type": "book",
+      "title": "Dinosaur Brains",
+      "status": "todo"
+    },
+    {
+      "id": 230,
+      "type": "book",
+      "title": "Irreducible",
+      "status": "todo",
+      "creator": "Federico Faggin"
+    },
+    {
+      "id": 231,
+      "type": "book",
+      "title": "Rtęć. Paradoks cnót, tom 1",
+      "status": "todo"
+    },
+    {
+      "id": 232,
+      "type": "book",
+      "title": "The Book of Why",
+      "status": "todo",
+      "creator": "Judea Pearl"
+    },
+    {
+      "id": 233,
+      "type": "book",
+      "title": "A Philosophical Guide to Change",
+      "status": "todo",
+      "creator": "Toby Handfield"
+    },
+    {
+      "id": 234,
+      "type": "book",
+      "title": "Teoria „Pozwól im”",
+      "status": "todo",
+      "creator": "Mel Robbins"
+    },
+    {
+      "id": 235,
+      "type": "book",
+      "title": "The Progress Principle",
+      "status": "todo",
+      "creator": "Teresa Amabile, Steven Kramer"
+    },
+    {
+      "id": 236,
+      "type": "book",
+      "title": "The Psychology of Achievement",
+      "status": "todo",
+      "creator": "Brian Tracy"
+    },
+    {
+      "id": 237,
+      "type": "book",
+      "title": "Drive",
+      "status": "todo",
+      "creator": "Daniel Pink"
+    },
+    {
+      "id": 238,
+      "type": "book",
+      "title": "Odzyskać polskość",
+      "status": "todo",
+      "creator": "Stanisław Krajski"
+    },
+    {
+      "id": 239,
+      "type": "book",
+      "title": "Ludowa historia Polski",
+      "status": "todo",
+      "creator": "Adam Leszczyński"
+    },
+    {
+      "id": 240,
+      "type": "book",
+      "title": "Mała Europa. Szkice polskie",
+      "status": "todo",
+      "creator": "Norman Davies"
+    },
+    {
+      "id": 241,
+      "type": "book",
+      "title": "Skrwawione ziemie",
+      "status": "todo",
+      "creator": "Timothy Snyder"
+    },
+    {
+      "id": 242,
+      "type": "book",
+      "title": "Inteligencja polska XIX i XX wieku",
+      "status": "todo",
+      "creator": "Marta Dobrzyńska"
+    },
+    {
+      "id": 243,
+      "type": "book",
+      "title": "Przeszłość i przyszłość polskiej inteligencji",
+      "status": "todo",
+      "creator": "Józef Chałasiński"
+    },
+    {
+      "id": 244,
+      "type": "book",
+      "title": "Esej o duszy polskiej",
+      "status": "todo",
+      "creator": "Ryszard Legutko"
+    },
+    {
+      "id": 245,
+      "type": "book",
+      "title": "Czas eksterminacji",
+      "status": "todo",
+      "creator": "Saul Friedländer"
+    },
+    {
+      "id": 246,
+      "type": "book",
+      "title": "Trudne sąsiedztwa",
+      "status": "todo",
+      "creator": "Janusz Zajączkowski"
+    },
+    {
+      "id": 247,
+      "type": "book",
+      "title": "Trans-Atlantyk",
+      "status": "todo",
+      "creator": "Witold Gombrowicz"
+    },
+    {
+      "id": 248,
+      "type": "book",
+      "title": "Sklepy cynamonowe",
+      "status": "todo",
+      "creator": "Bruno Schulz"
+    },
+    {
+      "id": 249,
+      "type": "book",
+      "title": "Piękni dwudziestoletni",
+      "status": "todo",
+      "creator": "Marek Hłasko"
+    },
+    {
+      "id": 250,
+      "type": "book",
+      "title": "Pornografia",
+      "status": "todo",
+      "creator": "Witold Gombrowicz"
+    },
+    {
+      "id": 251,
+      "type": "book",
+      "title": "Jedwabne szlaki",
+      "status": "todo",
+      "creator": "Peter Frankopan"
+    },
+    {
+      "id": 252,
+      "type": "book",
+      "title": "Imperium hiszpańskie",
+      "status": "todo",
+      "creator": "Henry Kamen"
+    },
+    {
+      "id": 253,
+      "type": "book",
+      "title": "Na krańce świata",
+      "status": "todo",
+      "creator": "Norman Davies"
+    },
+    {
+      "id": 254,
+      "type": "book",
+      "title": "Europa. Rozprawa historyka z historią",
+      "status": "todo",
+      "creator": "Norman Davies"
+    },
+    {
+      "id": 255,
+      "type": "book",
+      "title": "Wspaniałe królestwa",
+      "status": "todo",
+      "creator": "Martyn Rady"
+    },
+    {
+      "id": 256,
+      "type": "book",
+      "title": "Upadek cesarstwa rzymskiego",
+      "status": "todo",
+      "creator": "Peter Heather"
+    },
+    {
+      "id": 257,
+      "type": "book",
+      "title": "Historia Polski",
+      "status": "todo",
+      "creator": "Norman Davies"
+    },
+    {
+      "id": 258,
+      "type": "book",
+      "title": "Dzieje Polski",
+      "status": "todo",
+      "creator": "Andrzej Nowak"
+    },
+    {
+      "id": 259,
+      "type": "book",
+      "title": "Polska. Dzieje i kultura",
+      "status": "todo",
+      "creator": "Adam Zamoyski"
+    },
+    {
+      "id": 260,
+      "type": "book",
+      "title": "Ilustrowana historia Polski",
+      "status": "todo"
+    },
+    {
+      "id": 261,
+      "type": "book",
+      "title": "Całkiem zwyczajny kraj. Historia Polski bez martyrologii",
+      "status": "todo",
+      "creator": "Brian Porter-Szűcs"
+    },
+    {
+      "id": 262,
+      "type": "book",
+      "title": "Boże igrzysko",
+      "status": "todo",
+      "creator": "Norman Davies"
+    },
+    {
+      "id": 263,
+      "type": "book",
+      "title": "Archipelag GUŁag",
+      "status": "todo",
+      "creator": "Aleksandr Sołżenicyn"
+    },
+    {
+      "id": 264,
+      "type": "book",
+      "title": "Historia Polski",
+      "status": "todo",
+      "creator": "Jerzy Topolski"
+    },
+    {
+      "id": 265,
+      "type": "book",
+      "title": "Krótka historia Europy",
+      "status": "todo",
+      "creator": "Simon Jenkins"
+    },
+    {
+      "id": 266,
+      "type": "book",
+      "title": "Narodziny wszystkiego",
+      "status": "todo",
+      "creator": "David Graeber, David Wengrow"
+    },
+    {
+      "id": 267,
+      "type": "book",
+      "title": "O wojnie galijskiej",
+      "status": "todo",
+      "creator": "Juliusz Cezar"
+    }
+  ]
+}
